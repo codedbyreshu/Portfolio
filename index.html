@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Reshma Sundar — Blockchain Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+
+<!-- ── NAV ─────────────────────────────────────────────────── -->
+<nav id="nav">
+  <a href="#home" class="nav-logo">Reshma<span>.</span>S</a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="mailto:codedbyreshu@gmail.com" class="nav-cta">Hire Me</a>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ── HERO ────────────────────────────────────────────────── -->
+<section class="hero" id="home">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-bg-gradient"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Available for opportunities</div>
+    <h1 class="hero-name">
+      <span class="first">Reshma </span><span class="last">Sundar</span>
+    </h1>
+    <p class="hero-role">
+      <span class="highlight">Blockchain Developer</span> &nbsp;·&nbsp; Smart Contract Engineer &nbsp;·&nbsp; Web3 Builder
+    </p>
+    <p class="hero-desc">
+      Building secure, gas-efficient smart contracts on Ethereum. Crafting decentralized applications that reshape how the world transacts.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        View Projects
+      </a>
+      <a href="#contact" class="btn-secondary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Get In Touch
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">4+</div><div class="stat-label">DApp Projects</div></div>
+      <div class="stat"><div class="stat-num">ERC-721</div><div class="stat-label">NFT Contracts</div></div>
+      <div class="stat"><div class="stat-num">Web3</div><div class="stat-label">Certified</div></div>
+      <div class="stat"><div class="stat-num">Solidity</div><div class="stat-label">Primary Stack</div></div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <svg width="16" height="20" viewBox="0 0 16 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="1" width="14" height="22" rx="7"/><circle cx="8" cy="8" r="2" fill="currentColor" stroke="none"><animate attributeName="cy" values="8;14;8" dur="1.8s" repeatCount="indefinite"/></circle></svg>
+    SCROLL
+  </div>
+</section>
+
+<!-- ── ABOUT ────────────────────────────────────────────────── -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-eyebrow">Who I Am</div>
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="section-divider"></div>
+    <div class="about-grid fade-in">
+      <div class="about-visual">
+        <div class="about-card">
+          <div class="code-block">
+<span class="cm">// reshma.sol — Smart Contract Dev</span><br>
+<span class="kw">pragma solidity</span> ^<span class="num">0.8.20</span>;<br><br>
+<span class="kw">contract</span> <span class="fn">ReshmaProfile</span> {<br>
+&nbsp;&nbsp;<span class="kw">string public</span> name = <span class="str">"Reshma Sundar"</span>;<br>
+&nbsp;&nbsp;<span class="kw">string public</span> role = <span class="str">"Blockchain Dev"</span>;<br>
+&nbsp;&nbsp;<span class="kw">string public</span> location = <span class="str">"Erode, India"</span>;<br>
+&nbsp;&nbsp;<span class="kw">bool public</span> openToWork = <span class="num">true</span>;<br><br>
+&nbsp;&nbsp;<span class="kw">string[]</span> skills = [<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"Solidity"</span>, <span class="str">"Ethereum"</span>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"Hardhat"</span>, <span class="str">"OpenZeppelin"</span>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"NFTs"</span>, <span class="str">"DeFi"</span>, <span class="str">"IPFS"</span><br>
+&nbsp;&nbsp;];<br><br>
+&nbsp;&nbsp;<span class="kw">function</span> <span class="fn">hire</span>() <span class="kw">external returns</span> (<span class="kw">bool</span>) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">return</span> openToWork;<br>
+&nbsp;&nbsp;}<br>
+}
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <p>I'm a <strong>Blockchain Developer Fresher,</strong> Motivated and passionate Blockchain Developer 
+Fresher currently learning Solidity, Ethereum, 
+Smart Contract Development, and Web3 
+technologies.</p>
+        <p>Skilled in building decentralized 
+applications (DApps), writing secure smart 
+contracts, and working with blockchain 
+development tools such as Hardhat and 
+OpenZeppelin. Strong understanding of 
+blockchain fundamentals, Layer 2 concepts, 
+NFTs, and decentralized systems.</p>
+
+        <div class="tech-pills">
+          <span class="pill">Solidity</span>
+          <span class="pill">Ethereum</span>
+          <span class="pill">Hardhat</span>
+          <span class="pill">OpenZeppelin</span>
+          <span class="pill">IPFS</span>
+          <span class="pill">MetaMask</span>
+          <span class="pill">ERC-721</span>
+          <span class="pill">Remix IDE</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SKILLS ───────────────────────────────────────────────── -->
+<section id="skills" class="skills-bg">
+  <div class="section-inner">
+    <div class="section-eyebrow">What I Know</div>
+    <h2 class="section-title">Technical <span>Skills</span></h2>
+    <div class="section-divider"></div>
+    <div class="skills-grid">
+      <div class="skill-card fade-in">
+        <div class="skill-icon">⛓️</div>
+        <h3>Blockchain Core</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Ethereum</span><span class="skill-tag">EVM</span>
+          <span class="skill-tag">Consensus</span><span class="skill-tag">Merkle Trees</span>
+          <span class="skill-tag">Cryptography</span><span class="skill-tag">Wallets</span>
+        </div>
+      </div>
+      <div class="skill-card fade-in">
+        <div class="skill-icon">📄</div>
+        <h3>Smart Contracts</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Solidity</span>
+          <span class="skill-tag">ERC-721</span>
+          <span class="skill-tag">OpenZeppelin</span>
+        </div>
+      </div>
+      <div class="skill-card fade-in">
+        <div class="skill-icon">🛠️</div>
+        <h3>Dev Tools</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Hardhat</span><span class="skill-tag">Remix IDE</span>
+
+        </div>
+      </div>
+      <div class="skill-card fade-in">
+        <div class="skill-icon">🎨</div>
+        <h3>NFT & Storage</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">NFT Minting</span>
+          <span class="skill-tag">IPFS</span>
+          <span class="skill-tag">Pinata</span>
+          <span class="skill-tag">Metadata</span>
+          <span class="skill-tag">Token URI</span>
+        </div>
+      </div>
+      <div class="skill-card fade-in">
+        <div class="skill-icon">⚡</div>
+        <h3>Layer 2 & DeFi</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Polygon</span>
+          <span class="skill-tag">Optimism</span>
+          <span class="skill-tag">Arbitrum</span>
+          <!-- <span class="skill-tag">DeFi Protocols</span> -->
+
+       
+        </div>
+      </div>
+      <div class="skill-card fade-in">
+        <div class="skill-icon">🔗</div>
+        <h3>Web3 & Wallets</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">MetaMask</span>
+          <span class="skill-tag">WalletConnect</span>
+          <span class="skill-tag">Transaction Signing</span>
+          <span class="skill-tag">Git / GitHub</span>
+          <span class="skill-tag">DApp Frontend</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROJECTS ─────────────────────────────────────────────── -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="section-eyebrow">What I've Built</div>
+    <h2 class="section-title">Featured <span>Projects</span></h2>
+    <div class="section-divider"></div>
+    <div class="projects-grid">
+
+      <div class="project-card featured fade-in">
+        <div style="background:linear-gradient(135deg,rgba(0,255,178,.05),rgba(124,58,237,.08));padding:1.75rem 1.75rem 0;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+            <div>
+              <span class="featured-banner"> FEATURED</span>
+              <div style="margin-top:.75rem;display:flex;align-items:center;gap:.75rem">
+                <div style="width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#00FFB2,#7C3AED);display:flex;align-items:center;justify-content:center;font-size:1.4rem">🎨</div>
+                <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.25rem;font-weight:700;color:var(--text)">ERC-721 NFT Minting Platform</h3>
+              </div>
+            </div>
+            <div class="project-links"><a href="#" class="project-link">↗</a></div>
+          </div>
+          <p style="color:var(--muted);font-size:.9rem;line-height:1.7;margin:1rem 0 1.5rem">A production-ready NFT minting smart contract with allowlist minting, on-chain royalty enforcement via ERC-2981, and decentralized metadata storage on IPFS via Pinata. Implements gas-optimized batch minting, Ownable access control, and pausable minting with OpenZeppelin standards.</p>
+          <div class="project-stack" style="padding-bottom:1.75rem">
+            <span class="stack-tag">Solidity</span><span class="stack-tag">ERC-721</span>
+            <span class="stack-tag">Hardhat</span><span class="stack-tag">OpenZeppelin</span>
+            <span class="stack-tag">IPFS</span><span class="stack-tag">Pinata</span>
+            <span class="stack-tag">ERC-2981</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card fade-in">
+        <div class="project-header">
+          <div class="project-icon" style="background:linear-gradient(135deg,rgba(59,130,246,.2),rgba(124,58,237,.2))">🏥</div>
+          <div class="project-links"><a href="#" class="project-link">↗</a></div>
+        </div>
+        <div class="project-body">
+          <h3>Patient Management System</h3>
+          <p>Decentralized health records DApp with on-chain role-based access control (RBAC). Doctors, patients, and admins have distinct permissions managed entirely by smart contract logic — no central server.</p>
+          <div class="project-stack">
+            <span class="stack-tag">Solidity</span><span class="stack-tag">RBAC</span>
+            <span class="stack-tag">Ethereum</span><span class="stack-tag">Hardhat</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card fade-in">
+        <div class="project-header">
+          <div class="project-icon" style="background:linear-gradient(135deg,rgba(245,158,11,.2),rgba(239,68,68,.2))">🎫</div>
+          <div class="project-links"><a href="#" class="project-link">↗</a></div>
+        </div>
+        <div class="project-body">
+          <h3>Decentralized Ticket Booking</h3>
+          <p>Trustless event ticketing where each ticket is a unique ERC-721 NFT. On-chain ownership verification, capacity limits, and fraud-resistant transfer restrictions eliminate scalpers and counterfeits.</p>
+          <div class="project-stack">
+            <span class="stack-tag">ERC-721</span><span class="stack-tag">Solidity</span>
+            <span class="stack-tag">MetaMask</span><span class="stack-tag">Web3.js</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card fade-in">
+        <div class="project-header">
+          <div class="project-icon" style="background:linear-gradient(135deg,rgba(16,185,129,.2),rgba(59,130,246,.2))">🗳️</div>
+          <div class="project-links"><a href="#" class="project-link">↗</a></div>
+        </div>
+        <div class="project-body">
+          <h3>Blockchain Voting System</h3>
+          <p>Tamper-proof on-chain voting using wallet-based authentication to enforce one-person-one-vote. Full auditability of results with cryptographic guarantees — no election authority required.</p>
+          <div class="project-stack">
+            <span class="stack-tag">Solidity</span><span class="stack-tag">Ethereum</span>
+            <span class="stack-tag">Cryptography</span><span class="stack-tag">Remix</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── EXPERIENCE ───────────────────────────────────────────── -->
+<section id="experience" class="exp-bg">
+  <div class="section-inner">
+    <div class="section-eyebrow">My Journey</div>
+    <h2 class="section-title">Experience & <span>Education</span></h2>
+    <div class="section-divider"></div>
+    <div class="timeline fade-in">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2024 — PRESENT</div>
+        <div class="timeline-content">
+          <h3>Blockchain Developer Intern</h3>
+          <div class="company">Neophron Technology</div>
+          <ul>
+            <li>Developed and deployed Solidity smart contracts (ERC-721<!--, ERC-20-->) on Ethereum testnet using Hardhat and Remix IDE.</li>
+            <li>Built NFT minting DApps with IPFS/Pinata metadata storage and MetaMask wallet integration.</li>
+            <li>Applied OpenZeppelin libraries (Ownable, ReentrancyGuard, Pausable) for secure, auditable contracts.</li>
+            <li>Performed gas optimization, debugging, and supported full deployment pipelines on live testnets.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot" style="background:var(--violet-light)"></div>
+        <div class="timeline-date">PRESENT</div>
+        <div class="timeline-content">
+          <h3>PG Executive Certification</h3>
+          <div class="company">Advanced Blockchain Engineering & Web3 Development — Techara Academy, Erode</div>
+          <ul>
+            <li>Coursework: Solidity advanced patterns, DeFi protocols, Layer 2 solutions, NFT ecosystems.</li>
+            <li>Smart contract security auditing<!--Chainlink oracles, ---> and production deployment practices.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot" style="background:var(--violet)"></div>
+        <div class="timeline-date">JEPPIAAR MAAMALLAN ENGINEERING COLLEGE</div>
+        <div class="timeline-content">
+          <h3>B.E. — Electronics & Communication Engineering</h3>
+          <div class="company">Sriperumbudur, Chennai</div>
+          <ul>
+            <!-- <li>Strong foundation in systems architecture, signal processing, and digital electronics.</li> -->
+            <li>Applied engineering problem-solving now used in smart contract design and optimization.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:3rem">
+      <div class="section-eyebrow" style="margin-bottom:1rem">Certifications</div>
+      <div class="cert-grid">
+        <div class="cert-card"><div class="cert-badge">🏅</div><div class="cert-info"><h4>PG Executive Cert. — Blockchain Eng. & Web3</h4><p>Techara Academy</p></div></div>
+        <div class="cert-card"><div class="cert-badge">⛓️</div><div class="cert-info"><h4>Blockchain Internship Certificate</h4><p>Neophron Technologies</p></div></div>
+        <div class="cert-card"><div class="cert-badge">📝</div><div class="cert-info"><h4>Distinction — English Typewriting</h4><p>Tamil Nadu State Board (Lower & Higher)</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ──────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-eyebrow">Let's Connect</div>
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <div class="section-divider"></div>
+    <div class="contact-wrapper fade-in">
+      <div class="contact-info">
+        <h3>Open to Web3 Opportunities</h3>
+        <p>Whether you're building the next DeFi protocol, an NFT marketplace, or a Web3 startup — I'd love to hear about it. Let's build something decentralized together.</p>
+        <div class="contact-links">
+          <a href="mailto:codedbyreshu@gmail.com" class="contact-link">
+            <div class="contact-link-icon">✉️</div>
+            <div class="contact-link-text"><strong>Email</strong><span>codedbyreshu@gmail.com</span></div>
+          </a>
+          <a href="tel:+916383293138" class="contact-link">
+            <div class="contact-link-icon">📱</div>
+            <div class="contact-link-text"><strong>Phone</strong><span>+91-6383293138</span></div>
+          </a>
+          <a href="https://www.linkedin.com/in/reshma-sundar-ab91173a7/" target="_blank" class="contact-link">
+            <div class="contact-link-icon">💼</div>
+            <div class="contact-link-text"><strong>LinkedIn</strong><span>reshma-sundar-ab91173a7</span></div>
+          </a>
+          <a href="https://github.com/codedbyreshu" target="_blank" class="contact-link">
+            <div class="contact-link-icon">🐙</div>
+            <div class="contact-link-text"><strong>GitHub</strong><span>github.com/codedbyreshu</span></div>
+          </a>
+          <div class="contact-link" style="cursor:default">
+            <div class="contact-link-icon">📍</div>
+            <div class="contact-link-text"><strong>Location</strong><span>Erode, Tamil Nadu, India</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <div class="form-group"><label>Name</label><input type="text" placeholder="Your name"/></div>
+        <div class="form-group"><label>Email</label><input type="email" placeholder="your@email.com"/></div>
+        <div class="form-group"><label>Subject</label><input type="text" placeholder="Blockchain opportunity..."/></div>
+        <div class="form-group"><label>Message</label><textarea placeholder="Tell me about your project or opportunity..."></textarea></div>
+        <button class="form-submit" onclick="handleSubmit(this)">Send Message →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ───────────────────────────────────────────────── -->
+<footer>
+  <p>Designed & built by <a href="#home">Reshma Sundar</a> &nbsp;·&nbsp; Blockchain Developer &nbsp;·&nbsp; Erode, India &nbsp;·&nbsp; 2025</p>
+  <p style="margin-top:.5rem;font-family:'Space Mono',monospace;font-size:.7rem;color:#334155">0x52657368...6d61 &nbsp; // on-chain identity</p>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
